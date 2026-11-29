@@ -4,11 +4,11 @@
 </div>
 
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=34&center=true&vCenter=true&width=620&height=65&duration=4000&color=34c759&lines=Hi+There!+👋+I'm+Soumya+Basu;Data+Scientist+%26+AI+Engineer;Multi-Agent+LLMs+%7C+RAG+%7C+Document+AI" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=32&center=true&vCenter=true&width=650&height=70&duration=4000&color=00b300&lines=Hi+There!+👋+I'm+Soumya+Basu;Data+Scientist+%26+AI+Engineer;Multi-Agent+LLMs+%7C+RAG+%7C+Document+AI" />
 </h1>
 
 <p align="center">
-  <strong>Data Scientist &amp; AI Engineer</strong> building production Multi-Agent LLM systems, Legal/Policy RAG, Document AI, and Statistical ML pipelines on <strong>AWS</strong> (contracted to <strong>Amazon Payroll Tech</strong> via Quest Global).
+  <strong>Data Scientist & AI Engineer</strong> building production <strong>Multi-Agent LLM Systems, Legal/Policy RAG, Document AI, and Rigorous Evaluation Pipelines</strong> on <strong>AWS</strong> (contracted to <strong>Amazon Payroll Tech</strong> via Quest Global).
 </p>
 
 <p align="center">
@@ -20,33 +20,38 @@
 
 ---
 
-### What I Work On
-- **Multi-Agent LLM Orchestration:** Supervisor–specialist agent routing, authenticated tool/action groups, input validation, data-disclosure guardrails, and automated regression suites.
-- **Multilingual RAG &amp; Document AI:** Source-grounded retrieval over dense regulatory corpora, coordinate-grounded OCR extraction (AWS Textract + LLMs), and structured schema mapping.
-- **LLM Evaluation &amp; Reliability:** Multi-criteria grading rubrics, trace-based agent observability and regression evaluators, counterfactual hallucination detection, and formal SMT rule auditing.
-- **Statistical ML &amp; Anomaly Detection:** Pre-disbursement anomaly detection pipelines (EWMA, Modified Z-Score, IQR), imbalanced classification, and time-series/drift monitoring.
+### Focus Areas
+- **Multi-Agent Orchestration:** Supervisor-to-specialist agent routing on AWS Bedrock, authenticated action groups, strict input validation, and data-disclosure guardrails.
+- **RAG & Multilingual Document AI:** Agentic retrieval over legal/policy corpora, coordinate-grounded OCR matching (AWS Textract + Claude), and structured schema extraction.
+- **LLM Evaluation & Formal Verification:** Trace-based agent regression evaluators (Strands / AgentCore), custom multi-criteria rubrics, counterfactual hallucination detection, and formal SMT rule auditing.
+- **Statistical ML & Anomaly Detection:** Pre-disbursement anomaly pipelines (EWMA, Modified Z-Score, IQR) and imbalanced ticket classification.
+
+---
+
+### Publications
+- **PCNN-Based Grape Leaf Disease Detection Using MobileNetV2 and ViT with XAI** — *Springer* (Aug 24, 2025) · [Read Chapter](https://link.springer.com/chapter/10.1007/978-981-96-4880-1_22)
 
 ---
 
 ### Core Stack
-- **Generative AI &amp; LLMs:** Anthropic Claude (Opus, Sonnet, Haiku), Amazon Nova (Pro, Lite, Micro, 2 Lite), Strands Agents, Hugging Face Transformers, Sentence-Transformers, LoRA / Unsloth Fine-Tuning
-- **Cloud &amp; AI Infrastructure:** AWS Bedrock (Agents, AgentCore, Knowledge Bases, Guardrails, Prompt Management, Flows, Model Evaluation, Automated Reasoning), AWS Textract, OpenSearch Serverless, Titan Embeddings, SageMaker, S3, Serverless Architecture (Lambda, EventBridge, DynamoDB)
-- **Data Science, ML &amp; BI:** Python (Pandas, NumPy, Scikit-learn, Statsmodels, PyTorch, TensorFlow), SQL, R, Git, FastAPI, Tableau, Power BI, Streamlit
+- **GenAI & LLMs:** Anthropic Claude (Opus/Sonnet/Haiku), Amazon Nova (Pro/Lite/Micro/2 Lite), Strands Agents, Hugging Face Transformers, Sentence-Transformers, LoRA / Unsloth
+- **Cloud & Infrastructure:** AWS Bedrock (Agents, AgentCore, Knowledge Bases, Guardrails, Prompt Management, Flows, Model Evaluation, Automated Reasoning), AWS Textract, OpenSearch Serverless, SageMaker, Lambda, EventBridge, DynamoDB
+- **Data, ML & Analytics:** Python (Pandas, NumPy, Scikit-learn, PyTorch, TensorFlow, Statsmodels), SQL (MySQL, Oracle), R, Git, FastAPI, Tableau, Power BI
 
 ---
 
-### Selected Public Work
-- **[Fine-Tuning Large Language Models](https://github.com/s0ul141/Fine_Tuning_Large_Language_Models):** Domain adaptation of instruction-tuned Gemma-2-2B models using parameter-efficient LoRA/QLoRA via Unsloth ([published weights on Hugging Face](https://huggingface.co/s0uL141)).
-- **[State-Wise Business Activity Comparison &amp; Forecasting](https://github.com/s0ul141/Statewise-business-comparison-and-forecast):** 5-year sector growth forecasting and liquidity analysis across 28 Indian states deployed with Streamlit.
-- **[Generalized Medicine Recommendation System](https://github.com/s0ul141/Generalized-Medicine-Recommendation):** Symptom-based disease prediction and medication/precaution recommendation pipeline.
+### Highlighted Repositories
+- [`Fine_Tuning_Large_Language_Models`](https://github.com/s0ul141/Fine_Tuning_Large_Language_Models) — Parameter-efficient fine-tuning (LoRA / Unsloth) workflows for open-weight LLMs (published checkpoints on [Hugging Face](https://huggingface.co/s0uL141)).
+- [`Statewise-business-comparison-and-forecast`](https://github.com/s0ul141/Statewise-business-comparison-and-forecast) — 5-year economic activity forecasting and state-level liquidity comparison deployed with Streamlit.
+- [`Generalized-Medicine-Recommendation`](https://github.com/s0ul141/Generalized-Medicine-Recommendation) — Symptom-based classification and recommendation workflow.
 
 ---
 
 <p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=s0ul141&show_icons=true&title_color=34c759&icon_color=0d6efd&text_color=ffffff&bg_color=0a0a0a&hide_border=true" alt="Soumya's GitHub stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=s0ul141&size_weight=0.0005&count_weight=0.3&layout=compact&title_color=34c759&text_color=ffffff&bg_color=0a0a0a&icon_color=0d6efd&hide_border=true" alt="Top Languages" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=s0ul141&show_icons=true&title_color=34c759&icon_color=0d6efd&text_color=ffffff&bg_color=0a0a0a&hide_border=true" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=s0ul141&size_weight=0.0005&count_weight=0.3&layout=compact&title_color=34c759&text_color=ffffff&bg_color=0a0a0a&icon_color=0d6efd&hide_border=true" />
 </p>
 
 <p align="center">
-  <img width="720" src="https://streak-stats.demolab.com?user=s0ul141&theme=highcontrast&hide_border=true&border_radius=5&card_width=720&ring=34c759&fire=34c759&currStreakNum=34c759&sideNums=34c759&currStreakLabel=34c759&sideLabels=34c759&dates=ffffff" alt="GitHub Streak" />
+  <img width="800" src="https://streak-stats.demolab.com?user=s0ul141&theme=highcontrast&hide_border=true&border_radius=5&card_width=800&ring=34c759&fire=34c759&currStreakNum=34c759&sideNums=34c759&currStreakLabel=34c759&sideLabels=34c759&dates=ffffff" />
 </p>
